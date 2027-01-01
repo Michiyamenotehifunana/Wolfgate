@@ -6,9 +6,9 @@
   components:
   - type: Sprite
     scale: 0.75 , 0.75
-    sprite: _NF/Objects/Weapons/Guns/Revolvers/argenti.rsi
+    sprite: _WG/Weapons/Guns/Revolvers/argenti.rsi
   - type: Clothing
-    sprite: _NF/Objects/Weapons/Guns/Revolvers/argenti.rsi
+    sprite: _WG/Weapons/Guns/Revolvers/argenti.rsi
   - type: Gun
     fireRate: 2.5
     resetOnHandSelected: false
