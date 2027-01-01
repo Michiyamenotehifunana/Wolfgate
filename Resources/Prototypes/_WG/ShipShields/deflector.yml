@@ -43,7 +43,7 @@
     - MechMediumPlasmaProjectile
     - WGIonDisruptorBolt
   - type: Sprite
-    sprite: _WG/Structures/ShuttleComponents/md10.rsi
+    sprite: _WG/Resprites/_WG/Structures/ShuttleComponents/md10.rsi # WOLFGATE(Resprites): first batch
     snapCardinals: true
     layers:
     - state: control

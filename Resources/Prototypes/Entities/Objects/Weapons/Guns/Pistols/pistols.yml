@@ -109,7 +109,7 @@
   description: A small, easily concealable, but somewhat underpowered gun. Retrofitted with a fully automatic receiver. Uses 9x19mm ammo. The blueprint is nowhere to be found, but for unknown reasons this model of pistol has become so common that making new ones is no longer required. Outfitted with a threaded barrel & tactical device mount. # Mono: remove syndicate references
   components:
   - type: Sprite
-    sprite: _WG/Weapons/Guns/Pistols/viper.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Pistols/viper.rsi # WOLFGATE(Resprites): first batch
     layers: # Mono
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -218,7 +218,7 @@
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/pistol.ogg
   - type: Sprite
-    sprite: _WG/Weapons/Guns/Pistols/viper.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Pistols/viper.rsi # WOLFGATE(Resprites): first batch
     layers:
       - state: base
         map: ["enum.GunVisualLayers.Base"]
@@ -331,7 +331,7 @@
   description: The Mark 58 Offensive Handgun, the most abundant sidearm in the entire galaxy. Commonly called a Corporate War fragment, it was used until the bitter end. Uses .45 ACP ammo. Outfitted with a threaded barrel & tactical device mount.
   components:
   - type: Sprite
-    sprite: _WG/Weapons/Guns/Pistols/mk58.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Pistols/mk58.rsi # WOLFGATE(Resprites): first batch
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -341,7 +341,7 @@
     - map: ["barrelAttachment"] # Mono
       offset: 0.375, 0 # Wolfgate edit: New sprites
   - type: Clothing
-    sprite: _WG/Weapons/Guns/Pistols/mk58.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Pistols/mk58.rsi # WOLFGATE(Resprites): first batch
   - type: Gun
     fireRate: 5
     availableModes:

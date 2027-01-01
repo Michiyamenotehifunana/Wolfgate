@@ -722,7 +722,7 @@
   description: A civilian grade self-defense weapon that exhausts organic targets, weakening them until they collapse.
   components:
   - type: Sprite
-    sprite: _WG/Weapons/Guns/Battery/disabler.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Battery/disabler.rsi # WOLFGATE(Resprites): first batch
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -730,7 +730,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: Clothing
-    sprite: _WG/Weapons/Guns/Battery/disabler.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Battery/disabler.rsi # WOLFGATE(Resprites): first batch
     quickEquip: false
     slots:
     - suitStorage
@@ -752,7 +752,7 @@
     tags:
     - Taser
   - type: Sprite
-    sprite: _WG/Weapons/Guns/Battery/disabler_smg.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Battery/disabler_smg.rsi # WOLFGATE(Resprites): first batch
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -760,7 +760,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: Clothing
-    sprite: _WG/Weapons/Guns/Battery/disabler_smg.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Battery/disabler_smg.rsi # WOLFGATE(Resprites): first batch
     quickEquip: false
     slots:
     - suitStorage

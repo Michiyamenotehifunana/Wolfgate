@@ -411,7 +411,7 @@
     shieldColor: "#FF3333"
     collisionResistanceMultiplier: 0.05
   - type: Sprite
-    sprite: _WG/Structures/ShuttleComponents/ms500.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Structures/ShuttleComponents/ms500.rsi # WOLFGATE(Resprites): first batch
     snapCardinals: true
     layers:
     - state: control
@@ -455,7 +455,7 @@
     shieldColor: "#9933FF"
     collisionResistanceMultiplier: 0.6
   - type: Sprite
-    sprite: _WG/Structures/ShuttleComponents/ms250.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Structures/ShuttleComponents/ms250.rsi # WOLFGATE(Resprites): first batch
     snapCardinals: true
     layers:
     - state: control
@@ -547,7 +547,7 @@
     shieldColor: "#3399FF"
     collisionResistanceMultiplier: 0.5
   - type: Sprite
-    sprite: _WG/Structures/ShuttleComponents/ms100.rsi # WOLFGATE(Resprite): first batch
+    sprite: _WG/Resprites/_WG/Structures/ShuttleComponents/ms100.rsi # WOLFGATE(Resprites): first batch
     snapCardinals: true
     layers:
     - state: control

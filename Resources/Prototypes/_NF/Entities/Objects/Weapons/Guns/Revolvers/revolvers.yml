@@ -6,9 +6,9 @@
   components:
   - type: Sprite
     scale: 0.75 , 0.75
-    sprite: _WG/Weapons/Guns/Revolvers/argenti.rsi
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Revolvers/argenti.rsi # WOLFGATE(Resprites): first batch
   - type: Clothing
-    sprite: _WG/Weapons/Guns/Revolvers/argenti.rsi
+    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Revolvers/argenti.rsi # WOLFGATE(Resprites): first batch
   - type: Gun
     fireRate: 2.5
     resetOnHandSelected: false
