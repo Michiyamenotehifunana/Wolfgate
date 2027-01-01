@@ -10,6 +10,7 @@ module (`tarnyx_launcher.yml`).
 ### Textures
 
 - [`Resources/Textures/_WG/Objects/ShuttleWeapons/tarnyx_burst.rsi/`](../../../Resources/Textures/_WG/Objects/ShuttleWeapons/tarnyx_burst.rsi/)
+- [`Resources/Textures/_WG/Objects/Tools/drill.rsi/`](../../../Resources/Textures/_WG/Objects/Tools/drill.rsi/)
 
 ## Non-modular edits
 

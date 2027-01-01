@@ -262,7 +262,26 @@ The chips and rounds are defined in `lawbringer_upgrades.yml`.
 
 ### Textures
 
+- [`Resources/Textures/_WG/Weapons/Guns/Battery/disabler.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Battery/disabler.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Battery/disabler_smg.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Battery/disabler_smg.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Battery/energygun.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Battery/energygun.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Battery/holoflare_pistol.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Battery/holoflare_pistol.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Battery/laser_pistol.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Battery/laser_pistol.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Pistols/mk32.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Pistols/mk32.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Pistols/mk58.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Pistols/mk58.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Pistols/viper.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Pistols/viper.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Revolvers/argenti.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Revolvers/argenti.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Revolvers/fitz.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Revolvers/fitz.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Revolvers/inspector.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Revolvers/inspector.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Revolvers/python.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Revolvers/python.rsi/)
 - [`Resources/Textures/_WG/Weapons/Guns/Revolvers/strix.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Revolvers/strix.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Revolvers/ward.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Revolvers/ward.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Rifles/dragonfang.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Rifles/dragonfang.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Rifles/dragonfang_inhands_32x.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Rifles/dragonfang_inhands_32x.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Rifles/lecter.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Rifles/lecter.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Rifles/lecter_inhands_32x.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Rifles/lecter_inhands_32x.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Rifles/riversong.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Rifles/riversong.rsi/)
+- [`Resources/Textures/_WG/Weapons/Guns/Rifles/riversong_inhands_32x.rsi/`](../../../Resources/Textures/_WG/Weapons/Guns/Rifles/riversong_inhands_32x.rsi/)
 
 ### Audio
 
