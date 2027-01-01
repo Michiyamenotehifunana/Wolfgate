@@ -93,8 +93,9 @@
   components:
   - type: Sprite
     sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Revolvers/inspector.rsi # WOLFGATE(Resprites): first batch
+  # The new art has no belt or suit storage states, so a worn one keeps the old sprite.
   - type: Clothing
-    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Revolvers/inspector.rsi # WOLFGATE(Resprites): first batch
+    sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
   - type: RevolverAmmoProvider
     capacity: 6
     chambers: [ True, True, True, True, True, True ]
@@ -124,8 +125,9 @@
   components:
   - type: Sprite
     sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Revolvers/python.rsi # WOLFGATE(Resprites): first batch
+  # The new art has no belt or suit storage states, so a worn one keeps the old sprite.
   - type: Clothing
-    sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Revolvers/python.rsi # WOLFGATE(Resprites): first batch
+    sprite: Objects/Weapons/Guns/Revolvers/python.rsi
   - type: Gun
     selectedMode: Burst
     fireRate: 2

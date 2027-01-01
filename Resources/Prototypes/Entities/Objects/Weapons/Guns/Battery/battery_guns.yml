@@ -761,11 +761,6 @@
       shader: unshaded
   - type: Clothing
     sprite: _WG/Resprites/_WG/Objects/Weapons/Guns/Battery/disabler_smg.rsi # WOLFGATE(Resprites): first batch
-    quickEquip: false
-    slots:
-    - suitStorage
-    - Belt
-
   - type: Gun
     selectedMode: FullAuto
     fireRate: 4.5

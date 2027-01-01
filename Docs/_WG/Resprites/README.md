@@ -607,7 +607,10 @@ The Ripley APLU and the Ripley MK-II use tgstation's sprites, in `Resources/Text
   - first batch
   - RCD sprite without the old one drawn underneath
 - [`Resources/Prototypes/Entities/Objects/Weapons/Guns/Battery/battery_guns.yml`](../../../Resources/Prototypes/Entities/Objects/Weapons/Guns/Battery/battery_guns.yml): first batch
-- [`Resources/Prototypes/Entities/Objects/Weapons/Guns/Pistols/pistols.yml`](../../../Resources/Prototypes/Entities/Objects/Weapons/Guns/Pistols/pistols.yml): first batch
+- [`Resources/Prototypes/Entities/Objects/Weapons/Guns/Pistols/pistols.yml`](../../../Resources/Prototypes/Entities/Objects/Weapons/Guns/Pistols/pistols.yml)
+  - first batch
+  - fit the new sprite
+  - the base pistol's worn sprite is the old art
 - [`Resources/Prototypes/Entities/Objects/Weapons/Guns/Projectiles/magic.yml`](../../../Resources/Prototypes/Entities/Objects/Weapons/Guns/Projectiles/magic.yml): Port closet sprite mappings from upstream respritening batches.
 - [`Resources/Prototypes/Entities/Objects/Weapons/Guns/Revolvers/revolvers.yml`](../../../Resources/Prototypes/Entities/Objects/Weapons/Guns/Revolvers/revolvers.yml): first batch
 - [`Resources/Prototypes/Entities/Structures/conveyor.yml`](../../../Resources/Prototypes/Entities/Structures/conveyor.yml): Imp Sprite Ports
